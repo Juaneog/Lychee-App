@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lychee App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for a more aesthetic look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1a1a2e;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4a4a6a;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6a6a8a;
+      }
+      /* Light theme overrides when html[data-theme="light"] is set by the app */
+      html[data-theme="light"] body {
+        background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%) !important;
+        color: #0f172a !important;
+      }
+      html[data-theme="light"] .text-gray-200,
+      html[data-theme="light"] .text-gray-100,
+      html[data-theme="light"] .text-gray-300 {
+        color: #0f172a !important;
+      }
+      html[data-theme="light"] .bg-gray-800\/30,
+      html[data-theme="light"] .bg-gray-900\/70,
+      html[data-theme="light"] .bg-gray-800\/50,
+      html[data-theme="light"] .bg-gray-900,
+      html[data-theme="light"] .bg-gray-800 {
+        background-color: rgba(255,255,255,0.8) !important;
+        color: #0f172a !important;
+      }
+      html[data-theme="light"] .bg-gray-700 {
+        background-color: rgba(0,0,0,0.06) !important;
+      }
+      html[data-theme="light"] .bg-blue-600 {
+        background-color: #0ea5e9 !important;
+        color: #fff !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-900 text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lychee Art Analysis Expert</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for a more aesthetic look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1a1a2e;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4a4a6a;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6a6a8a;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-900 text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAYAAAA+VemSAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAYvSURBVHgB7d0/axRVGMDx/y8JImIlgo2FWEgRTDZiJ4gIdrGIsFJBILaCf8BOsBGCYCsFRbAVBCy0sRBDEV/AQkhQBK3E1sLSTjZ2YmFhFkbj8b0z3PM/3Nw377z3vM937jnL3DsIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAwUa1etb5vrS/Wq4/X6+er9WvNdfwEwJ9XrT/W6n/udg8AQJgZzP4CgOkxmw8A0GOMzwMA9BjD/QMA0GMM9w8AQI8x3D8AAD3GcD8AAD3GcD8AAD3GcD8AAD3G+DwAQI8xPg8A0GMM9w8AQI8x3D8AAD3GcD8AAD3GcD8AAD3GcD8AAD3GcD8AQI8xPg8A0GOMzwMA9BjD/QMA0GMM9w8AQI8x3D8AAD3GcD8AAD3GcD8AAD3G+DwAQI8xPg8A0GMM9w8AQI8x3D8AAD3GcD8AAD3GcP8AAAD4a6uV1Wp/HwCA/x+r1Uq9v9b6rtVq9V+r1Uqr1b7+37O+X62v16t3ajV2BQDA/49Vq5Xv1+r5Wv2pVm9U6/et1i+r9ZeqfQYA4P+v1t+o1t9V69+q1q+q9fer1f+o1gMAAP+vVmt/BQDwf7+1/gUA4P9erf4GAMA/rdbz1fqn1frr1foVAIB/Wq0fq/Xz1frv1frT1Wp3AAB+gNXqF6r1N6r1b6r156rVbgAA/AB+9b9V67mq3QMAwA/gCgCA7zG+DgDw/wT4OgDA/x7h6wAAvgj4OgDAjwK+DgDwi4CvAwD8KODrAAD/IeLrAAB/SPB1AIBfBb4OAPCrgK8DAHwR8HUAgL8I+DoAwL8H+DoAwL8A+DoAwLcA+DoAwL9X+DoAwDcC+DoAwDcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwLcK+DoAwLcC+DoAwLcC+DoAwDcC+DoAwDcC+DoAwLcC+DoAwDcC+DoAwDc6Vevf7veAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8u/wEAAAAAAAAAAAAAAIAO8B9jYmIA/x/Y7wAAAABJRU5ErkJggg==" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lychee Art Analysis Expert</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom scrollbar for a more aesthetic look */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #1a1a2e;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4a4a6a;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6a6a8a;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-900 text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

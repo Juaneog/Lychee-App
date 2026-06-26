@@ -1,0 +1,5 @@
+{
+  "name": "Art Analysis Expert",
+  "description": "An expert system for art analysis that provides technical, stylistic, originality, market, and economic evaluations of artworks from an uploaded image.",
+  "requestFramePermissions": []
+}
